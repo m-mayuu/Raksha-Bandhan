@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For My Sisters ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ========================= -->
+    <!-- FLOATING HEARTS -->
+    <!-- ========================= -->
+
+    <div id="hearts-container"></div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 1 - OPENING -->
+    <!-- ========================= -->
+
+    <div class="opening-screen">
+
+        <div class="hearts">
+            ❤️
+        </div>
+
+        <h1>
+            Heyyy... 👀
+        </h1>
+
+        <p>
+            I made something special for you.
+        </p>
+
+        <p class="small-text">
+            And yes... you have to click the button 😏
+        </p>
+
+        <button onclick="openSurprise()">
+            💌 Open Your Surprise
+        </button>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 2 - SHINCHAN -->
+    <!-- ========================= -->
+
+    <div id="shinchan-screen"
+         class="shinchan-screen">
+
+        <img src="images/shinchan-dance.gif"
+             alt="Dancing Shinchan"
+             class="shinchan-gif">
+
+        <h2>
+            Okayyy... 👀
+        </h2>
+
+        <p>
+            Before we get emotional...
+        </p>
+
+        <p>
+            Let's start with some Shinchan 😂
+        </p>
+
+        <button onclick="nextScreen()">
+            Next →
+        </button>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 3 - RAKSHA BANDHAN -->
+    <!-- ========================= -->
+
+    <div id="rakhi-screen"
+         class="rakhi-screen">
+
+        <div class="rakhi-decoration">
+            🪢
+        </div>
+
+        <h1>
+            Happy Raksha Bandhan ❤️
+        </h1>
+
+        <p class="rakhi-message">
+
+            To my two amazing sisters,
+
+            <br><br>
+
+            No matter how much we fight,
+            annoy each other,
+            or make fun of each other...
+
+            <br><br>
+
+            I'm really lucky to have you both
+            in my life. 🫶
+
+        </p>
+
+        <p class="rakhi-small">
+            And this little website is just for you two. ❤️
+        </p>
+
+        <button onclick="chooseSister()">
+            Next →
+        </button>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 4 - SISTER SELECTION -->
+    <!-- ========================= -->
+
+    <div id="sister-screen"
+         class="sister-screen">
+
+        <div class="selection-heart">
+            ❤️
+        </div>
+
+        <h1>
+            Okay... this part is just for you 👀
+        </h1>
+
+        <p>
+            Who are you?
+        </p>
+
+        <div class="sister-options">
+
+            <button class="sister-card"
+                    onclick="selectSister('sister1')">
+
+                👩
+
+                <span>
+                    Sister 1
+                </span>
+
+            </button>
+
+
+            <button class="sister-card"
+                    onclick="selectSister('sister2')">
+
+                👩
+
+                <span>
+                    Sister 2
+                </span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 5 - COMMON MESSAGE -->
+    <!-- ========================= -->
+
+    <div id="message-screen"
+         class="message-screen">
+
+        <div class="message-icon">
+            💌
+        </div>
+
+        <h1>
+            For Both of You ❤️
+        </h1>
+
+        <div class="message-box">
+
+            <p>
+                You both are not just my sisters,
+                you are a very special part
+                of my life.
+            </p>
+
+            <p>
+                We fight, we annoy each other,
+                we make fun of each other...
+                but at the end of the day,
+                I know how lucky I am
+                to have you both. 🫶
+            </p>
+
+            <p>
+                No matter where life takes us,
+                I'll always be your brother
+                and I'll always be there for you. ❤️
+            </p>
+
+        </div>
+
+        <button onclick="showMemories()">
+            There's More ❤️
+        </button>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 6 - SURPRISE -->
+    <!-- ========================= -->
+
+    <div id="surprise-screen"
+         class="surprise-screen">
+
+        <div class="gift"
+             onclick="openGift()">
+
+            🎁
+
+        </div>
+
+        <h1>
+            एक मिनिट... 👀
+        </h1>
+
+        <p>
+            अजून एक surprise आहे!
+        </p>
+
+        <p class="tap-text">
+            🎁 Gift वर tap करा
+        </p>
+
+
+        <div id="surprise-message"
+             class="surprise-message">
+
+            <h2>
+                ❤️ माझ्या दोन्ही बहिणींसाठी
+            </h2>
+
+            <p>
+                चल, आता थोडं emotional होणं बंद 😂
+            </p>
+
+            <p>
+                तुम्ही दोघी माझ्या आयुष्यात आहात,
+                हेच माझ्यासाठी खूप मोठं आहे. ❤️
+            </p>
+
+            <p>
+                आपली भांडणं होतात,
+                एकमेकांची मजा घेतो,
+                एकमेकांना चिडवतो...
+                पण हे सगळं असूनही तुम्ही दोघी
+                माझ्यासाठी खूप special आहात. 🫶
+            </p>
+
+            <p>
+                आणि हो...
+                आता तुम्ही माझ्यापासून
+                सुटका करून घेऊ शकत नाही. 😌😂
+            </p>
+
+            <p>
+                कारण मी तुमचा भाऊ आहे — कायमचा! ❤️
+            </p>
+
+            <p>
+                कितीही दूर गेलो तरी
+                तुमच्यासाठी नेहमीच तिथे असेन.
+            </p>
+
+            <h2>
+                Happy Raksha Bandhan
+                माझ्या दोन्ही बहिणींना! 🪢❤️
+            </h2>
+
+            <button onclick="showFinal()">
+                One Last Thing ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SCREEN 7 - FINAL -->
+    <!-- ========================= -->
+
+    <div id="final-screen"
+         class="final-screen">
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+        <h1>
+            One Last Thing...
+        </h1>
+
+
+        <div class="final-message">
+
+            <p>
+                तुम्ही दोघी माझ्यासाठी
+                किती special आहात,
+                हे कदाचित मी रोज सांगत नाही.
+            </p>
+
+            <p>
+                पण एक गोष्ट कायम लक्षात ठेवा...
+            </p>
+
+            <h2>
+                तुमचा भाऊ नेहमी
+                तुमच्या सोबत आहे. 🫶
+            </h2>
+
+            <p>
+                कितीही मोठे झालो,
+                कितीही दूर गेलो,
+            </p>
+
+            <h2>
+                आपलं नातं नेहमी
+                असंच राहील. ❤️
+            </h2>
+
+        </div>
+
+
+        <div class="final-rakhi">
+            🪢
+        </div>
+
+        <h2 class="final-title">
+
+            Happy Raksha Bandhan,
+            <br>
+            माझ्या बहिणींनो! ❤️
+
+        </h2>
+
+        <p class="made-with-love">
+            Made with ❤️ by your brother
+        </p>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

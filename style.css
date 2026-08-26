@@ -1,0 +1,1094 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    color: #3d2435;
+}
+
+
+/* ========================= */
+/* COMMON BUTTON */
+/* ========================= */
+
+button {
+
+    border: none;
+
+    padding: 15px 28px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #d63384;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+
+    transform: translateY(-3px) scale(1.05);
+
+}
+
+
+button:active {
+
+    transform: scale(0.95);
+
+}
+
+
+/* ========================= */
+/* FLOATING HEARTS */
+/* ========================= */
+
+#hearts-container {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 100;
+}
+
+
+.floating-heart {
+
+    position: absolute;
+
+    bottom: -50px;
+
+    opacity: 0.7;
+
+    animation:
+        heartFloat linear forwards;
+}
+
+
+@keyframes heartFloat {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: 0.7;
+
+    }
+
+    100% {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* ========================= */
+/* SCREEN 1 - OPENING */
+/* ========================= */
+
+.opening-screen {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffd6e8,
+            #e8d7ff
+        );
+
+    padding: 20px;
+}
+
+
+.opening-screen h1 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 52px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.opening-screen p {
+
+    font-size: 21px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.small-text {
+
+    font-size: 15px !important;
+
+    opacity: 0.7;
+
+    margin-bottom: 30px !important;
+
+}
+
+
+.hearts {
+
+    font-size: 75px;
+
+    margin-bottom: 20px;
+
+    animation:
+        heartbeat 1.5s infinite;
+
+}
+
+
+/* ========================= */
+/* SCREEN 2 - SHINCHAN */
+/* ========================= */
+
+.shinchan-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1f8,
+            #eee4ff
+        );
+
+    padding: 20px;
+
+}
+
+
+.shinchan-gif {
+
+    width: 220px;
+
+    max-width: 70%;
+
+    margin-bottom: 25px;
+
+    border-radius: 20px;
+
+}
+
+
+.shinchan-screen h2 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 38px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.shinchan-screen p {
+
+    font-size: 20px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.shinchan-screen button {
+
+    margin-top: 25px;
+
+}
+
+
+/* ========================= */
+/* SCREEN 3 - RAKHI */
+/* ========================= */
+
+.rakhi-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe4ec,
+            #f3e5ff,
+            #fff1d6
+        );
+
+    padding: 25px;
+
+}
+
+
+.rakhi-decoration {
+
+    font-size: 75px;
+
+    margin-bottom: 20px;
+
+    animation:
+        float 2s infinite ease-in-out;
+
+}
+
+
+.rakhi-screen h1 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 46px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.rakhi-message {
+
+    max-width: 650px;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+}
+
+
+.rakhi-small {
+
+    font-size: 16px !important;
+
+    opacity: 0.75;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ========================= */
+/* SCREEN 4 - SISTER */
+/* ========================= */
+
+.sister-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffe5f0,
+            #e9ddff
+        );
+
+    padding: 25px;
+
+}
+
+
+.selection-heart {
+
+    font-size: 65px;
+
+    margin-bottom: 15px;
+
+    animation:
+        heartbeat 1.5s infinite;
+
+}
+
+
+.sister-screen h1 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 34px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.sister-screen > p {
+
+    font-size: 21px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.sister-options {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+.sister-card {
+
+    width: 150px;
+
+    height: 150px;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 45px;
+
+    background: rgba(255,255,255,0.85);
+
+    color: #d63384;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.8);
+
+    box-shadow:
+        0 10px 25px
+        rgba(0,0,0,0.12);
+
+}
+
+
+.sister-card span {
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+}
+
+
+/* ========================= */
+/* SCREEN 5 - MESSAGE */
+/* ========================= */
+
+.message-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #eee5ff
+        );
+
+    padding: 25px;
+
+}
+
+
+.message-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+    animation:
+        float 2s infinite ease-in-out;
+
+}
+
+
+.message-screen h1 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 42px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.message-box {
+
+    max-width: 650px;
+
+    background:
+        rgba(255,255,255,0.7);
+
+    padding: 28px;
+
+    border-radius: 25px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.8);
+
+    backdrop-filter:
+        blur(12px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.08);
+
+    margin-bottom: 25px;
+
+}
+
+
+.message-box p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* ========================= */
+/* SCREEN 6 - SURPRISE */
+/* ========================= */
+
+.surprise-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1d6,
+            #ffe4f0,
+            #e8ddff
+        );
+
+    padding: 25px;
+
+    overflow-y: auto;
+
+}
+
+
+.gift {
+
+    font-size: 110px;
+
+    cursor: pointer;
+
+    animation:
+        giftFloat 2s infinite ease-in-out;
+
+    margin-bottom: 15px;
+
+}
+
+
+.surprise-screen h1 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 40px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.surprise-screen > p {
+
+    font-size: 21px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.tap-text {
+
+    font-size: 16px !important;
+
+    opacity: 0.7;
+
+    margin-bottom: 20px !important;
+
+}
+
+
+.surprise-message {
+
+    display: none;
+
+    max-width: 650px;
+
+    background:
+        rgba(255,255,255,0.85);
+
+    padding: 28px;
+
+    border-radius: 25px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.8);
+
+    backdrop-filter:
+        blur(12px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.1);
+
+    margin-top: 15px;
+
+    animation:
+        appear 0.8s ease;
+
+}
+
+
+.surprise-message h2 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 27px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.surprise-message p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ========================= */
+/* SCREEN 7 - FINAL */
+/* ========================= */
+
+.final-screen {
+
+    display: none;
+
+    height: 100vh;
+
+    width: 100%;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffdce8,
+            #eadcff,
+            #fff0d5
+        );
+
+    padding: 25px;
+
+    overflow-y: auto;
+
+}
+
+
+.final-heart {
+
+    font-size: 75px;
+
+    margin-bottom: 15px;
+
+    animation:
+        heartbeat 1.5s infinite;
+
+}
+
+
+.final-screen h1 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 46px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.final-message {
+
+    max-width: 650px;
+
+    background:
+        rgba(255,255,255,0.75);
+
+    padding: 30px;
+
+    border-radius: 30px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.8);
+
+    backdrop-filter:
+        blur(12px);
+
+    box-shadow:
+        0 12px 35px
+        rgba(0,0,0,0.1);
+
+    margin-bottom: 25px;
+
+}
+
+
+.final-message p {
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+}
+
+
+.final-message h2 {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 23px;
+
+    line-height: 1.5;
+
+    margin: 15px 0;
+
+}
+
+
+.final-rakhi {
+
+    font-size: 55px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.final-title {
+
+    font-family:
+        'Playfair Display',
+        serif;
+
+    font-size: 26px;
+
+    line-height: 1.5;
+
+}
+
+
+.made-with-love {
+
+    margin-top: 20px;
+
+    font-size: 15px;
+
+    opacity: 0.65;
+
+}
+
+
+/* ========================= */
+/* ANIMATIONS */
+/* ========================= */
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes giftFloat {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50% {
+        transform:
+            translateY(-12px)
+            rotate(3deg);
+    }
+
+    100% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+}
+
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.15);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.1);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* ========================= */
+/* SCREEN TRANSITION */
+/* ========================= */
+
+.fade-out {
+
+    animation:
+        fadeOut 0.5s ease forwards;
+
+}
+
+
+.fade-in {
+
+    animation:
+        fadeIn 0.7s ease forwards;
+
+}
+
+
+@keyframes fadeOut {
+
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+
+}
+
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    .opening-screen h1 {
+        font-size: 38px;
+    }
+
+    .opening-screen p {
+        font-size: 19px;
+    }
+
+    .shinchan-screen h2 {
+        font-size: 30px;
+    }
+
+    .rakhi-screen h1 {
+        font-size: 34px;
+    }
+
+    .rakhi-message {
+        font-size: 18px;
+    }
+
+    .sister-screen h1 {
+        font-size: 26px;
+    }
+
+    .sister-options {
+        gap: 15px;
+    }
+
+    .sister-card {
+        width: 130px;
+        height: 130px;
+    }
+
+    .message-screen h1 {
+        font-size: 32px;
+    }
+
+    .message-box {
+        padding: 20px;
+    }
+
+    .message-box p {
+        font-size: 16px;
+    }
+
+    .gift {
+        font-size: 90px;
+    }
+
+    .surprise-screen h1 {
+        font-size: 30px;
+    }
+
+    .surprise-message {
+        padding: 20px;
+    }
+
+    .surprise-message p {
+        font-size: 16px;
+    }
+
+    .final-screen h1 {
+        font-size: 32px;
+    }
+
+    .final-message {
+        padding: 20px;
+    }
+
+    .final-message p {
+        font-size: 16px;
+    }
+
+    .final-message h2 {
+        font-size: 20px;
+    }
+
+    .final-title {
+        font-size: 22px;
+    }
+
+}
